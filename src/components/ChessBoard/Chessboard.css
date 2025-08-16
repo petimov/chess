@@ -1,5 +1,12 @@
+.chessboard {}
+
 .chessboard {
-    width: 650px;
-    height: 650px;
-    background-color: green;
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+}
+
+.chessboard>div {
+    width: 70px;
+    height: 70px;
+    background-color: blue;
 }

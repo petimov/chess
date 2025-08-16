@@ -7,10 +7,9 @@ const Chessboard = () => {
 
     const board = [];
 
-    for (let i; i < horizontalAxis.length; i++) {
-        console.log(i)
-        for (let j; j < verticalAxis.length; j++) {
-            board.push(<span>{horizontalAxis[i]}</span>)
+    for (let i = 0; i < horizontalAxis.length; i++) {
+        for (let j = 0; j < verticalAxis.length; j++) {
+            board.push(<div>{9 - verticalAxis[i]} {horizontalAxis[j]}</div>)
         }
     }
 
